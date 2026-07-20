@@ -29,7 +29,8 @@ GitHub Issues in this repository are public. **Report this card** opens a draft
 issue containing publisher-owned pack title, pack ID, pack version, card ID,
 question, and current answer. It does not include the learner's answer,
 correctness, progress, identity, or device data, and nothing is submitted until
-the user chooses to submit it.
+the user chooses to submit it. GitHub associates a submitted issue with the
+reporter's GitHub account and displays that account name and avatar publicly.
 
 Do not place personal or confidential information in an issue. If you choose to
 include such information, GitHub and public visitors may process or view it
