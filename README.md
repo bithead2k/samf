@@ -4,6 +4,7 @@ This public repository contains only Markdown documentation intended for the
 String Around My Finger Jekyll site and GitHub wiki.
 
 - [Public documentation](index.md)
+- [Fact-pack catalog](packs.md)
 - [Create a card pack](creating-card-packs.md)
 - [Support and feedback](support.md)
 - [Privacy](privacy.md)

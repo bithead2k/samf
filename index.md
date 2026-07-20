@@ -15,6 +15,7 @@ advanced learning tools are planned.
 
 ## Documentation
 
+- [Fact-pack catalog](packs.md)
 - [Create a local card pack](creating-card-packs.md)
 - [Support and feedback](support.md)
 - [Privacy policy](privacy.md)
